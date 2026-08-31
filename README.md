@@ -1,0 +1,1 @@
+Run AshishTrade V7.0 now. Use the latest available NSE+BSE market data. Perform a completely fresh market-wide scan. Do not give any preference to stocks discussed previously. Find the best opportunities for +12% before -3.5% within 2–35 trading sessions.
